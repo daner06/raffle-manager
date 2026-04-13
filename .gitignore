@@ -1,0 +1,39 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+backend/.venv
+backend/uploads
+.env
+!**/.env.example
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+summary.txt
+
+# Terraform (Azure)
+terraform/azure/.terraform/
+terraform/azure/*.tfstate
+terraform/azure/*.tfstate.*
+terraform/azure/*.tfvars
+!terraform/azure/terraform.tfvars.example
+terraform/azure/crash.log
+terraform/azure/override.tf

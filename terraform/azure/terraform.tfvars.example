@@ -1,0 +1,21 @@
+# Copy to terraform.tfvars (never commit secrets).
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+environment = "dev"
+location    = "uksouth"
+project_name = "raffle"
+
+# Prepended to names (default cd- → e.g. rg-cd-raffle-dev). Set "" to omit.
+# resource_prefix = "cd-"
+
+# Optional: set a fixed admin password; leave empty to auto-generate.
+# db_password = "change-me-demo-only"
+
+# Public Docker Hub namespace when use_acr = false (image raffle-api:latest).
+dockerhub_username = "your-dockerhub-user"
+
+# Optional: full image ref overrides Docker Hub / ACR default.
+# docker_image = "docker.io/your-dockerhub-user/raffle-api:latest"
+
+# false = Docker Hub (cheapest for demos); true = Basic ACR in Azure.
+use_acr = false
